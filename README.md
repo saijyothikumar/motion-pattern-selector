@@ -1,17 +1,17 @@
 # Motion Pattern Selector
 
-A skill for turning a concrete interface-motion request into a short, justified list of relevant motion-pattern IDs. It considers the UI surface, trigger, runtime, performance limits, and reduced-motion behavior. It is not a general UI/UX checklist; skip it for static work with no motion request.
+`v0.2.0` (pattern catalog snapshot from spec `v2.0`).
 
-For agents, start with [`SKILL.md`](SKILL.md). This README is a quick map for people browsing the folder. The bundled catalog and references are sufficient to use the skill.
+A self-contained, GitHub-compatible skill and knowledge graph for turning a concrete interface-motion request into a short, justified list of motion-pattern IDs based on UI surface, trigger, runtime, performance limits, and reduced-motion fallbacks. Skip it for static UI work with no motion request.
 
-## Files
+- Agents: start with [`SKILL.md`](SKILL.md).
+- Browsing the graph: start with [`index.md`](index.md).
 
-- [`SKILL.md`](SKILL.md) — when to use the skill and its selection workflow.
-- [`references/routing.md`](references/routing.md) — how to route across overlapping surface, trigger, and technique facets.
-- [`references/surface-categories.md`](references/surface-categories.md) — category meanings and selection cues.
-- [`references/selection-constraints.md`](references/selection-constraints.md) — priority, runtime, motion-tier, and reduced-motion gates.
-- [`references/selection-checklist.md`](references/selection-checklist.md) — concise output format and routing examples.
-- [`references/pattern-catalog.md`](references/pattern-catalog.md) — pattern IDs, names, runtime, tier, and fallback metadata.
+## Structure
+
+- [`patterns/`](patterns/index.md) — 12 independent family nodes (266 patterns total) with niche (`N`) flags inline per family.
+- [`constraints/`](constraints/index.md) — priority, motion tiers, runtime labels, global gates, baseline defaults, and [`F0`–`F5` reduced-motion fallbacks](constraints/reduced-motion.md).
+- [`guides/`](guides/routing.md) — multi-facet routing model and [`selection-checklist.md`](guides/selection-checklist.md) output format + routing probe.
 
 ## License
 
